@@ -11,3 +11,6 @@ a TCP connection and returns 0 if the port is open.
 1. Define the target IP and list of ports
 2. Loop through each port and attempt a connection
 3. Print open or closed for each port
+
+## Notes
+Built with the assistance of Claude AI as part of a learning project
